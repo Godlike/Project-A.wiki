@@ -21,3 +21,10 @@ Example 1
         9. Prognosis (all is well, all is normal, all is bad - what to do in each?)
         10. Cashflow
 2. Preproduction
+   1. Take concept doc + design doc for vertical slice
+   2. Full narrative scenario for vertical slice
+   3. Full storyboard for trailer      
+   4. Artbook for vertical slice
+       1. 2D art to set project style
+       2. Asset creation process
+       3. Engine settings, art pipeline, compatibility with render and light, engine test results
