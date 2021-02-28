@@ -28,3 +28,12 @@ Example 1
        1. 2D art to set project style
        2. Asset creation process
        3. Engine settings, art pipeline, compatibility with render and light, engine test results
+  5. Selection of art references
+       1. Character
+       2. Scene, set, landmark
+       3. Library of textures and shaders
+  6. Full description of a production pipeline
+  7. Full description of a tech pipeline
+  8. Report on project work env
+  9. R&D for key features in Engine, prototypes
+  10. Correction of earlier docs, if needed
